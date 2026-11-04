@@ -2,6 +2,12 @@
 
 I research and build across healthcare, AI, and financial markets.
 
+### Current research
+
+- **Point-in-time LLMs.** Look-ahead-free language models and a backtesting environment for AI-driven trading strategies, designed to keep post-cutoff information from leaking into results.
+- **AI strategy research.** A multi-agent research harness that surfaces fundamental long/short ideas from contested news and reasoning across market, filing, and alternative data.
+- **Prediction and agentic tooling for healthcare.** Predictive models and AI agents for hospital operations and care coordination.
+
 ### Selected work
 
 *Most source is kept private; happy to walk through it or share access on request.*
@@ -13,6 +19,6 @@ I research and build across healthcare, AI, and financial markets.
 
 ### Stack
 
-Python · JavaScript · LLM application development · FHIR / healthcare data · serverless & GitHub Actions automation
+Python · JavaScript · LLM application development · point-in-time modeling & backtesting · FHIR / healthcare data · serverless & GitHub Actions automation
 
 📫 ajersher61@gmail.com · UChicago
