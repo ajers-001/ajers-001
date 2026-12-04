@@ -21,7 +21,7 @@ We are currently running research at an academic institution to validate our mod
 
 ### 📈 Investing
 
-I run a personal long/short equity book focused on fundamental, event-driven ideas, and I write about them on my investing Substack.
+I run a personal long/short equity book focused on fundamental, event-driven ideas, and I write about them on my [Substack](https://ajersher61.substack.com).
 
 - **event-engine.** An AI-automated, event-driven research engine that powers my mid-cap special-situations trading strategy. It maintains a tracked stock universe and runs a scheduled daily pipeline: ingesting SEC/EDGAR filings plus market, macro, news, and regulatory data, enriching it with an LLM, and publishing a curated research digest straight into Notion, where the trade analysis lives. *Python · SQLite · GitHub Actions · 161 tests.*
 - **market-briefings.** Automated twice-daily market-intelligence emails. A multi-source data bundle (Yahoo / FRED / Finnhub / CNN) is synthesized by an LLM and delivered via SendGrid on a GitHub Actions schedule. *Python · serverless.*
