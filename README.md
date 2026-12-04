@@ -6,8 +6,6 @@ I spend my time on three things: building Clementine Health, AI research, and in
 
 **[Clementine Health](https://clementinehealth.app)** is an AI discharge-coordination platform for hospitals. It integrates with Epic via FHIR R4, predicts discharge barriers, scores readiness, and automates prior authorization and medical-necessity documentation to reduce avoidable length of stay.
 
-- **granola-sync (Clementine CRM).** A local web app that turns Granola meeting notes into a lightweight CRM. It syncs each call to a Google Sheet, tracks multi-stage follow-ups, auto-detects replies in Gmail, and sends scheduled email reminders so nothing slips. *Python · Flask · Google APIs.*
-
 ### 🔬 Current research
 
 - **Reading full phrases in the J-space.** Extending Anthropic's J-lens so it reads out whole multi-token phrases, not just single tokens or word pieces, for a clearer view of what a model is thinking before it speaks. *Write-up coming soon on Substack.*
