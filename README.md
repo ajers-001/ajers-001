@@ -4,7 +4,13 @@ I spend my time on three things: building Clementine Health, AI research, and in
 
 ### 🍊 Building Clementine Health
 
-**[Clementine Health](https://clementinehealth.app)** is an AI discharge-coordination platform for hospitals. It integrates with Epic via FHIR R4, predicts discharge barriers, scores readiness, and automates prior authorization and medical-necessity documentation to reduce avoidable length of stay.
+**[Clementine Health](https://clementinehealth.app)** builds AI discharge coordinators for hospitals. As soon as a patient is admitted, we predict what they will need to go home, map out what has to happen, and use agents to automate the repetitive work that keeps patients from leaving on time, such as:
+
+- checking whether a rehab, nursing, or other post-acute facility has a bed open
+- confirming the pharmacy has the patient's medications
+- calling to make sure X-rays and any other holds in the hospital are done
+
+We are currently running research at an academic institution to validate our model and methods, and to show that this substantially reduces avoidable LOS (length of stay).
 
 ### 🔬 Current research
 
