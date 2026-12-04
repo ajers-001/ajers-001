@@ -14,7 +14,7 @@ We are currently running research at an academic institution to validate our mod
 
 ### 🔬 Current research
 
-- **Reading full phrases in the J-space.** Extending Anthropic's J-lens so it reads out whole multi-token phrases, not just single tokens or word pieces, for a clearer view of what a model is thinking before it speaks. *Write-up coming soon on Substack.*
+- **[Quiet-J: reading full phrases in the J-space](https://ajersher61.substack.com/p/interpreting-multi-token-concepts).** A training-free extension of the J++ lens, built on Anthropic's J-lens, that reads out the whole multi-token phrases a model is thinking but not saying, not just single tokens or word pieces.
 - **Point-in-time LLMs.** Look-ahead-free language models and a backtesting environment for AI-driven trading strategies, designed to keep post-cutoff information from leaking into results.
 - **AI strategy research.** A multi-agent research harness that surfaces fundamental long/short ideas from contested news and reasoning across market, filing, and alternative data.
 - **Prediction and agentic tooling for healthcare.** Predictive models and AI agents for hospital operations and care coordination.
